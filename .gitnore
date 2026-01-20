@@ -3,4 +3,10 @@
 *.tfstate
 *.tfstate.backup
 .terraform.lock.hcl
-.env
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
