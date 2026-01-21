@@ -1,0 +1,11 @@
+orbidi_challenge:
+  target: prod
+  outputs:
+    prod:
+      type: bigquery
+      method: oauth
+      project: dauntless-gate-484822-j5
+      dataset: analytics_us
+      location: US
+      threads: 4
+      priority: interactive

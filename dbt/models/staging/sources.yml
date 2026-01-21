@@ -1,0 +1,7 @@
+sources:
+  - name: raw_us
+    database: dauntless-gate-484822-j5
+    schema: raw_us
+    tables:
+      - name: raw_weather_hourly
+      - name: taxi_trips_2023

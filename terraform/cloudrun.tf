@@ -7,7 +7,7 @@ resource "google_cloud_run_v2_job" "weather_ingestor" {
       service_account = google_service_account.weather_sa.email
 
       containers {
-     
+
         image = "europe-west1-docker.pkg.dev/${var.project_id}/${google_artifact_registry_repository.docker_repo.repository_id}/weather-ingestor:latest"
 
         env {
@@ -16,7 +16,7 @@ resource "google_cloud_run_v2_job" "weather_ingestor" {
         }
         env {
           name  = "BQ_DATASET"
-          value = "raw"
+          value = "raw_us"
         }
         env {
           name  = "BQ_TABLE"

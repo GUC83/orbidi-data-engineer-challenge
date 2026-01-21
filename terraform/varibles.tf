@@ -14,3 +14,9 @@ variable "bq_location" {
   type        = string
   default     = "EU"
 }
+variable "bq_location_us" {
+  description = "BigQuery dataset location for US resources"
+  type        = string
+  default     = "US"
+}
+

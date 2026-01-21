@@ -1,0 +1,7 @@
+name: "orbidi_challenge"
+version: "1.0.0"
+config-version: 2
+profile: "orbidi_challenge"
+model-paths: ["models"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
