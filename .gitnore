@@ -4,9 +4,10 @@
 *.tfstate.backup
 .terraform.lock.hcl
 
+# dbt
+dbt/target/
+dbt/logs/
+
 # Python
 __pycache__/
 *.pyc
-
-# OS
-.DS_Store
