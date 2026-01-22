@@ -119,10 +119,15 @@ Key fields include:
 
 .
 ├── terraform/          # Infrastructure as Code (GCP)
+
 ├── ingestion/          # Weather ingestion service (Python + Docker)
+
 ├── dbt/                # dbt project (models, sources, tests)
+
 ├── dbt_runner/         # Cloud Run container to execute dbt
+
 ├── README.md
+
 └── .gitignore
 
 ## 5 How to Run the Project
@@ -190,5 +195,7 @@ Improvements
 
 Full orchestration of ingestion → transformation (Cloud Scheduler / Composer)
 Extended data quality and observability checks
+
 Data catalog and lineage integration
+
 Domain ownership and data contracts aligned with a Data Mesh approach
