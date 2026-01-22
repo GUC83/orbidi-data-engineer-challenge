@@ -1,0 +1,13 @@
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/.terraform.lock.hcl
+
+# dbt
+dbt/target/
+dbt/logs/
+
+# Python
+__pycache__/
+*.pyc
